@@ -27,4 +27,4 @@ Hey! My name is Kate Mekechuk, and I am an incoming 2027 PhD student in the Math
 
 I am mainly interested in partial differential equations and general relativity, and specifically researching weak cosmic censorship. At the moment, I am taking a gap year and living in New York City. 
 
-Outside of mathematics, I enjoy reading, playing [four suit spider solitaire](https://www.solitr.com/spider-solitaire-four-suits), and exploring new restaurants and cafes (currently in New York).
+Outside of mathematics, I enjoy playing [four suit spider solitaire](https://www.solitr.com/spider-solitaire-four-suits), biking, and exploring new restaurants and cafes.
